@@ -1,0 +1,66 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.container{
+    background-color: #eeee;
+    margin: 20px ;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4 , 1fr);
+    gap: 10px 10px;
+}
+.job{
+    color: #1f1e1e35;
+}
+.first{
+    font-weight: bold;
+    margin-top: 10px;
+}
+.second{
+    margin-top: 10px;
+}
+.container div{
+    padding: 15px;
+    border-bottom: 5px solid red;
+}
+.one ,
+.two,
+.four,
+.six,
+.sev,
+.nine,
+.ten
+{
+    background-color: white;
+}
+
+.three,
+.five,
+.eight{
+    background-color: black;
+    color: white;
+}
+
+.one{
+    grid-column: 1/3;
+}
+.three{
+    grid-column: 4;
+    grid-row: 1/4;
+}
+.four{
+    grid-row: 2/4;
+}
+.five{
+    grid-column: 2/4;
+}
+.six{
+    grid-column: 2/4;
+}
+.sev{
+    grid-column: 1/2;
+}

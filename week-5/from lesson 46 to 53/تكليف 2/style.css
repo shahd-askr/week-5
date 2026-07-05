@@ -1,0 +1,22 @@
+*{
+    box-sizing: border-box;
+}
+.parent{
+    width: 600px;
+    height: 300px;
+    margin: 10px auto;
+    background-color: #eeee;
+    display: flex;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    align-content: space-between;
+}
+.parent div{
+    width: calc(98% /3);
+    background-color: orangered;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}

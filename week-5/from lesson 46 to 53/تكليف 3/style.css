@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+}
+.parent{
+    width: 600px;
+    height: 300px;
+    margin: 20px auto;
+    background-color: #eeee;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+   /* align-content: space-between;*/
+}
+.parent div{
+    color: white;
+    background-color: #56446cee;
+    text-align: center;
+    width: calc(98% /3);
+    padding: 10px;
+    align-content: center;
+}
+.one{
+    order: 6;
+    align-self: flex-end;
+}
+.two{
+    order: 5;
+    align-self: stretch;
+}
+.three{
+    order: 2;
+    align-self: flex-start;
+}
+.four{
+    order: 3;
+    align-self: stretch;
+    
+}
+.five{
+    order: 4;
+    align-self: stretch;
+}
+.six{
+
+    order: 1;
+    align-self: stretch;
+}

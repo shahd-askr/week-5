@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+}
+div{
+    width: 600px;
+    background-color: #eeee;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    border-left: 10px solid #d35400 ;
+    border-right: 10px solid #712bc0;
+}
+div::first-letter{
+    color: red;
+}
+div:before {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  background-color: red;
+  height: 10px;
+  background-image: linear-gradient(
+    to right,
+    #d35400 20%,
+    #05faff 20%,
+    #05faff 40%,
+    #5dd956 40%, 
+    #5dd956 60%, 
+    #ed2f76 60%, 
+    #ed2f76 80%, 
+    #712bc0 80%);
+
+}
+div::after {
+  content: "";
+  position: absolute;
+  bottom: 0px;
+  left: 0;
+  width: 100%;
+  background-color: red;
+  height: 10px;
+  background-image: linear-gradient(
+    to right,
+    #d35400 20%,
+    #05faff 20%,
+    #05faff 40%,
+    #5dd956 40%, 
+    #5dd956 60%, 
+    #ed2f76 60%, 
+    #ed2f76 80%, 
+    #712bc0 80%);
+}

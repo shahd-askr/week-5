@@ -1,0 +1,27 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.grid {
+    counter-reset: my-counter;
+    background-color: #ddd;
+    padding: 20px;
+    width: 800px;
+    height: 400px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 10px 10px;
+}
+
+.grid div{
+    background-color: rgb(230, 94, 198);
+    counter-increment: my-counter;
+    padding: 10px;
+    text-align: center;
+}
+.grid div::before{
+    content : "Element" counter(my-counter)
+}

@@ -1,0 +1,37 @@
+*{
+    box-sizing: border-box;
+}
+
+div{
+    position: relative;
+    width: 600px;
+     margin: 20px auto;
+}
+input{
+    background-color: #eeee;
+    width: 100%;
+    padding: 20px;
+    border: none;
+    outline: none;
+}
+div::after{
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    /*background-color: red;*/
+    height: 10px;
+    background-image: linear-gradient(
+        to right,
+        #d35400 50%,
+        #8e44ad 50%
+    );
+}
+.one{
+    caret-color: red;
+}
+.two input ,
+.three input{
+    color: #beb9b9ee;
+}
